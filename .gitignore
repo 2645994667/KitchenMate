@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 自己拍的测试照片和录屏不用进仓库
+# 截图要留着，README 和报告里引用了；录屏太大，单独传
+demo/*.mp4

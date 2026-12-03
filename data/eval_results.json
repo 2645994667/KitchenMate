@@ -1,0 +1,14 @@
+{
+  "hit_at_3": 0.9333333333333333,
+  "hit_at_3_detail": {
+    "中式": 1.0,
+    "西式": 1.0,
+    "日料": 0.8
+  },
+  "n_eval": 15,
+  "pass_rate": 1.0,
+  "manual_flags": [1, 1, 1],
+  "retriever_backend": "tfidf",
+  "n_recipes": 30,
+  "note": "此文件由笔记本运行时记录。跑 python eval.py 会重新生成，并补上三条端到端问答的完整文本。"
+}
