@@ -6,7 +6,7 @@
 
 已经部署到魔搭创空间，打开就能用，不用装环境：
 
-<https://modelscope.cn/studios/Ljj6969666/kitchenmate>
+<https://modelscope.cn/studios/Ljj6969666/Kitchen>
 
 空间用的是免费 CPU 资源，闲置一段时间会休眠，第一次打开可能要等十几秒，之后就是秒开。
 
